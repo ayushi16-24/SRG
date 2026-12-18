@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="skyV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F2942"/>
+      <stop offset="60%" stop-color="#C2410C"/>
+      <stop offset="100%" stop-color="#FCD34D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#skyV)"/>
+  <circle cx="560" cy="195" r="52" fill="#FEF3C7" opacity="0.9"/>
+  <!-- Temple spires & ghat steps -->
+  <g fill="#431407">
+    <path d="M110 380 L145 220 L180 380 Z"/>
+    <path d="M210 380 L250 185 L290 380 Z"/>
+    <path d="M320 380 L355 235 L390 380 Z"/>
+    <rect x="60" y="340" width="420" height="65"/>
+  </g>
+  <rect y="400" width="800" height="200" fill="#0C2442"/>
+  <g fill="#FDE68A" opacity="0.85">
+    <circle cx="210" cy="450" r="5"/><circle cx="340" cy="470" r="6"/><circle cx="480" cy="445" r="5"/>
+    <circle cx="585" cy="485" r="6"/><circle cx="150" cy="515" r="5"/>
+  </g>
+</svg>

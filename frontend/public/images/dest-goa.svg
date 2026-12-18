@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F2942"/>
+      <stop offset="50%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#FDE047"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="410" fill="url(#skyG)"/>
+  <circle cx="400" cy="310" r="68" fill="#FEF3C7" opacity="0.92"/>
+  <rect y="390" width="800" height="210" fill="#0369A1"/>
+  <path d="M0 470 Q240 430 480 465 T800 450 L800 600 L0 600 Z" fill="#FDE68A" opacity="0.88"/>
+  <!-- Palm silhouettes -->
+  <g fill="#071A33">
+    <path d="M110 490 Q125 320 145 200 L160 205 Q138 325 128 490 Z"/>
+    <path d="M150 205 Q95 180 55 215 Q105 205 148 218 Z"/>
+    <path d="M152 205 Q130 145 95 135 Q138 158 155 208 Z"/>
+    <path d="M155 205 Q195 145 235 160 Q192 175 158 210 Z"/>
+    <path d="M156 210 Q215 205 245 240 Q200 225 154 220 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="skyU" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F2942"/>
+      <stop offset="55%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E40AF"/>
+      <stop offset="100%" stop-color="#071A33"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="390" fill="url(#skyU)"/>
+  <circle cx="400" cy="245" r="56" fill="#FEF3C7" opacity="0.9"/>
+  <path d="M0 330 Q170 250 380 315 T800 280 L800 390 L0 390 Z" fill="#1E3A5F" opacity="0.8"/>
+  <!-- Lake Palace silhouette -->
+  <g fill="#FFFBEB">
+    <rect x="250" y="340" width="300" height="50"/>
+    <path d="M275 340 L275 312 Q295 292 315 312 L315 340 Z"/>
+    <path d="M365 340 L365 298 Q400 268 435 298 L435 340 Z"/>
+    <path d="M485 340 L485 312 Q505 292 525 312 L525 340 Z"/>
+    <g fill="#0D2B4E" opacity="0.5">
+      <rect x="285" y="352" width="16" height="24" rx="8"/><rect x="330" y="352" width="16" height="24" rx="8"/>
+      <rect x="390" y="348" width="20" height="28" rx="10"/><rect x="454" y="352" width="16" height="24" rx="8"/>
+      <rect x="498" y="352" width="16" height="24" rx="8"/>
+    </g>
+  </g>
+  <rect y="390" width="800" height="210" fill="url(#lake)"/>
+  <!-- Shimmering water reflections -->
+  <g stroke="#FDE68A" stroke-width="3" opacity="0.45" stroke-linecap="round">
+    <line x1="280" y1="420" x2="520" y2="420"/><line x1="310" y1="448" x2="490" y2="448"/>
+    <line x1="340" y1="478" x2="460" y2="478"/><line x1="365" y1="510" x2="435" y2="510"/>
+  </g>
+</svg>

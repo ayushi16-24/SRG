@@ -1,0 +1,28 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.venv.venv/
+venv/
+env/
+.env
+*.egg-info/
+backend/media/
+
+# Node / Vite
+node_modules/
+frontend/dist/
+dist/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log

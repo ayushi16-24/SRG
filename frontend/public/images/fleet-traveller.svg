@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bgT" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF7ED"/>
+      <stop offset="100%" stop-color="#FFEDD5"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgT)"/>
+  <ellipse cx="400" cy="382" rx="300" ry="24" fill="#0F2942" opacity="0.16"/>
+  <!-- Tempo Traveller / Urbania -->
+  <g transform="translate(105, 145)">
+    <path d="M25 190 L32 62 Q38 35 72 35 L435 35 Q488 35 516 95 L560 120 Q575 130 575 170 L575 205 L25 205 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="4"/>
+    <rect x="65" y="60" width="95" height="58" rx="8" fill="#0D2B4E"/>
+    <rect x="175" y="60" width="95" height="58" rx="8" fill="#0D2B4E"/>
+    <rect x="285" y="60" width="95" height="58" rx="8" fill="#0D2B4E"/>
+    <path d="M395 60 L465 60 L498 118 L395 118 Z" fill="#0D2B4E"/>
+    <path d="M40 135 L550 135" stroke="#EA580C" stroke-width="6"/>
+    <circle cx="140" cy="208" r="40" fill="#0F172A"/>
+    <circle cx="140" cy="208" r="20" fill="#E2E8F0"/>
+    <circle cx="460" cy="208" r="40" fill="#0F172A"/>
+    <circle cx="460" cy="208" r="20" fill="#E2E8F0"/>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bgC" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgC)"/>
+  <ellipse cx="400" cy="378" rx="275" ry="22" fill="#0F2942" opacity="0.16"/>
+  <!-- Executive Sedan / Hatchback -->
+  <g transform="translate(135, 185)">
+    <path d="M25 148 L38 102 Q58 60 130 52 L310 52 Q368 52 406 94 L502 108 Q530 116 532 146 L532 168 L22 168 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="4"/>
+    <path d="M128 66 L300 66 Q348 66 382 100 L96 100 Z" fill="#0D2B4E"/>
+    <rect x="218" y="66" width="12" height="35" fill="#FFFFFF"/>
+    <path d="M498 118 L528 124 L528 138 L498 134 Z" fill="#F59E0B"/>
+    <circle cx="132" cy="170" r="38" fill="#0F172A"/>
+    <circle cx="132" cy="170" r="19" fill="#E2E8F0"/>
+    <circle cx="424" cy="170" r="38" fill="#0F172A"/>
+    <circle cx="424" cy="170" r="19" fill="#E2E8F0"/>
+  </g>
+</svg>

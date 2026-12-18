@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="skyH" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0C2442"/>
+      <stop offset="65%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#skyH)"/>
+  <circle cx="180" cy="145" r="46" fill="#FEF3C7" opacity="0.92"/>
+  <!-- Snow peaks -->
+  <polygon points="0,420 190,190 360,360 520,140 710,340 800,260 800,600 0,600" fill="#1E3A5F"/>
+  <polygon points="190,190 135,255 180,245 215,270 250,250" fill="#F8FAFC"/>
+  <polygon points="520,140 450,235 505,220 545,250 595,218" fill="#FFFFFF"/>
+  <!-- Forefront foothills -->
+  <path d="M0 440 Q240 360 480 420 T800 385 L800 600 L0 600 Z" fill="#0F2942"/>
+  <!-- Mountain winding road -->
+  <path d="M220 600 Q340 520 420 490 T590 430" stroke="#F59E0B" stroke-width="6" fill="none" opacity="0.75"/>
+</svg>

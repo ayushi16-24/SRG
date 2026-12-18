@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bgS" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#DBEAFE"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgS)"/>
+  <ellipse cx="400" cy="378" rx="285" ry="24" fill="#0F2942" opacity="0.16"/>
+  <!-- Executive SUV / MPV -->
+  <g transform="translate(125, 165)">
+    <path d="M35 165 L52 92 Q68 58 118 52 L352 52 Q408 52 448 98 L516 112 Q548 120 550 155 L550 185 L28 185 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="4"/>
+    <path d="M108 68 L342 68 Q384 68 418 106 L88 106 Z" fill="#0D2B4E"/>
+    <rect x="215" y="68" width="12" height="39" fill="#FFFFFF"/>
+    <rect x="315" y="68" width="10" height="39" fill="#FFFFFF"/>
+    <path d="M512 125 L546 132 L546 148 L512 142 Z" fill="#F59E0B"/>
+    <path d="M36 135 L64 132 L64 150 L36 150 Z" fill="#EA580C"/>
+    <circle cx="132" cy="188" r="42" fill="#0F172A"/>
+    <circle cx="132" cy="188" r="22" fill="#E2E8F0"/>
+    <circle cx="436" cy="188" r="42" fill="#0F172A"/>
+    <circle cx="436" cy="188" r="22" fill="#E2E8F0"/>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="skyT" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="50%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#FEF3C7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#skyT)"/>
+  <circle cx="590" cy="175" r="54" fill="#FFFBEB" opacity="0.9"/>
+  <!-- Taj Mahal silhouette -->
+  <g fill="#FFFDF8" transform="translate(150, 120)">
+    <rect x="70" y="250" width="360" height="40" fill="#F1F5F9"/>
+    <!-- Minarets -->
+    <rect x="65" y="120" width="16" height="140"/><path d="M63 120 Q73 102 83 120 Z"/>
+    <rect x="419" y="120" width="16" height="140"/><path d="M417 120 Q427 102 437 120 Z"/>
+    <rect x="125" y="148" width="12" height="105"/><path d="M123 148 Q131 134 139 148 Z"/>
+    <rect x="363" y="148" width="12" height="105"/><path d="M361 148 Q369 134 377 148 Z"/>
+    <!-- Central Mausoleum -->
+    <rect x="165" y="145" width="170" height="105"/>
+    <path d="M205 145 Q205 68 250 52 Q295 68 295 145 Z"/>
+    <line x1="250" y1="30" x2="250" y2="55" stroke="#D97706" stroke-width="3"/>
+    <path d="M178 145 Q190 120 202 145 Z"/>
+    <path d="M298 145 Q310 120 322 145 Z"/>
+    <path d="M225 250 L225 182 Q250 158 275 182 L275 250 Z" fill="#CBD5E1"/>
+  </g>
+  <!-- Mughal garden & reflecting pool -->
+  <rect y="410" width="800" height="190" fill="#0F2942"/>
+  <polygon points="355,410 445,410 510,600 290,600" fill="#38BDF8" opacity="0.55"/>
+  <polygon points="370,415 430,415 450,560 350,560" fill="#FEF3C7" opacity="0.35"/>
+</svg>

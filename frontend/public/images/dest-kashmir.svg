@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="skyK" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="55%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <linearGradient id="waterK" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#0F2942"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="360" fill="url(#skyK)"/>
+  <circle cx="520" cy="215" r="50" fill="#FEF3C7" opacity="0.9"/>
+  <polygon points="0,360 150,235 310,320 490,210 660,310 800,245 800,360" fill="#1E3A5F" opacity="0.85"/>
+  <rect y="360" width="800" height="240" fill="url(#waterK)"/>
+  <!-- Shikara boat -->
+  <g transform="translate(260, 415)">
+    <path d="M0 30 Q110 55 245 24 L270 10 L215 38 L25 38 Z" fill="#451A03"/>
+    <path d="M55 26 L75 0 L175 0 L195 26 Z" fill="#EA580C"/>
+    <line x1="85" y1="0" x2="85" y2="26" stroke="#FDE68A" stroke-width="3"/>
+    <line x1="165" y1="0" x2="165" y2="26" stroke="#FDE68A" stroke-width="3"/>
+  </g>
+  <g stroke="#FDE68A" stroke-width="2.5" opacity="0.45">
+    <line x1="470" y1="395" x2="570" y2="395"/><line x1="490" y1="425" x2="550" y2="425"/>
+  </g>
+</svg>

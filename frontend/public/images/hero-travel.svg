@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071A33"/>
+      <stop offset="48%" stop-color="#133A63"/>
+      <stop offset="78%" stop-color="#B45309"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="72%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#F97316" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hill1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3A5F" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0B223D"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10253E"/>
+      <stop offset="100%" stop-color="#061224"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <rect width="1600" height="900" fill="url(#sun)"/>
+  <circle cx="1150" cy="410" r="92" fill="#FEF3C7" opacity="0.92"/>
+  <path d="M0 540 Q280 430 560 510 T1120 460 T1600 500 L1600 900 L0 900 Z" fill="url(#hill1)"/>
+  <!-- Distant Rajasthan fort & palace silhouette -->
+  <g fill="#0E2947" opacity="0.92">
+    <path d="M740 535 L740 465 L765 465 L765 435 Q785 405 805 435 L805 465 L830 465 L830 420 Q860 375 890 420 L890 465 L920 465 L920 435 Q940 405 960 435 L960 465 L990 465 L990 535 Z"/>
+    <rect x="755" y="475" width="12" height="18" rx="6" fill="#FDE68A" opacity="0.65"/>
+    <rect x="854" y="445" width="14" height="24" rx="7" fill="#FDE68A" opacity="0.7"/>
+    <rect x="945" y="475" width="12" height="18" rx="6" fill="#FDE68A" opacity="0.65"/>
+    <!-- Battlements -->
+    <path d="M620 555 L620 515 L640 515 L640 525 L660 525 L660 515 L680 515 L680 525 L700 525 L700 515 L720 515 L720 555 Z"/>
+    <path d="M1010 555 L1010 505 L1035 505 L1035 518 L1060 518 L1060 505 L1085 505 L1085 555 Z"/>
+  </g>
+  <!-- Midground ridge -->
+  <path d="M0 645 Q360 565 760 615 T1600 585 L1600 900 L0 900 Z" fill="#0B2038"/>
+  <!-- Scenic highway sweep -->
+  <path d="M0 760 Q640 675 1120 715 T1600 680 L1600 900 L0 900 Z" fill="url(#road)"/>
+  <path d="M720 900 Q920 770 1440 692" stroke="#F59E0B" stroke-width="4" stroke-dasharray="28 24" fill="none" opacity="0.7"/>
+  <!-- Sleek touring SUV silhouette -->
+  <g transform="translate(960, 650)">
+    <ellipse cx="145" cy="96" rx="145" ry="14" fill="#020812" opacity="0.65"/>
+    <path d="M24 72 L38 38 Q50 22 76 20 L185 20 Q218 20 240 42 L276 48 Q292 52 294 68 L294 82 L18 82 Z" fill="#F8FAFC"/>
+    <path d="M62 28 L178 28 Q202 28 220 44 L52 44 Z" fill="#1E3A5F"/>
+    <rect x="132" y="28" width="6" height="17" fill="#F8FAFC"/>
+    <path d="M276 54 L292 56 L292 64 L276 62 Z" fill="#FDE68A"/>
+    <circle cx="72" cy="82" r="20" fill="#0F172A"/>
+    <circle cx="72" cy="82" r="10" fill="#CBD5E1"/>
+    <circle cx="232" cy="82" r="20" fill="#0F172A"/>
+    <circle cx="232" cy="82" r="10" fill="#CBD5E1"/>
+  </g>
+  <!-- Subtle stars -->
+  <g fill="#FFFFFF" opacity="0.45">
+    <circle cx="180" cy="140" r="2"/><circle cx="340" cy="95" r="1.5"/><circle cx="520" cy="170" r="2"/>
+    <circle cx="680" cy="110" r="1.5"/><circle cx="260" cy="240" r="1.5"/>
+  </g>
+</svg>
